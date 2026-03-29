@@ -1,0 +1,37 @@
+body {  
+    font-family:Poppings, sans-serif ;
+    font-size: 12px;
+    background-color: aqua;
+    color: rgb(210, 52, 184);
+}
+
+h1 { 
+    animation: color-change 3s infinite;
+    color: black;
+    font-size: 22px;
+
+}
+
+h2 {
+    :hoover {
+        color: rgb(0, 132, 255)
+    
+
+    }
+
+
+}
+
+.meteoblue-widget {
+    width: 20%;
+    max-width: 250px;
+    height: auto;
+    max-height: 340px;
+
+}
+
+@keyframes color-change {
+  0%   { color: rgb(255, 251, 0); }
+  50%  { color: rgb(255, 0, 13); }
+  100% { color: rgb(255, 251, 0); }
+}
